@@ -1,0 +1,7 @@
+{"level":"error","message":"triggerJob error: Job validation failed: status: `running` is not a valid enum value for path `status`.","timestamp":"2026-03-10 15:12:08"}
+{"level":"error","message":"triggerJob error: Job validation failed: status: `running` is not a valid enum value for path `status`.","timestamp":"2026-03-10 15:12:57"}
+{"level":"error","message":"triggerJob error: Job validation failed: status: `running` is not a valid enum value for path `status`.","timestamp":"2026-03-10 15:13:02"}
+{"level":"error","message":"triggerJob error: Job validation failed: status: `running` is not a valid enum value for path `status`.","timestamp":"2026-03-10 15:15:34"}
+{"level":"error","message":"❌ Job \"Email Summary Job\" trigger failed: handler is not defined","timestamp":"2026-03-10 15:18:55"}
+{"level":"error","message":"getAllJobs error: Connection pool for ac-exhplgc-shard-00-02.tbdcjtf.mongodb.net:27017 was cleared because another operation failed with: \"connection <monitor> to 159.41.79.122:27017 closed\"","timestamp":"2026-03-10 19:57:36"}
+{"level":"error","message":"💥 Uncaught Exception: listen EADDRINUSE: address already in use :::3000","timestamp":"2026-03-10 22:17:36"}
